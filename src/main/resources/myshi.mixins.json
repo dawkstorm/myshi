@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "net.dawkmeow.myshi.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"mixins": [
+		"AnimalMixin",
+		"CowMixin",
+		"CreeperMixin",
+		"ExampleMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
